@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #191b1a;
+    color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 60vh;
+    margin-top: 24px;
+}
+
+h1 {
+    color: #5e5e5e;
+    margin: 10px auto;
+
+}
+
+main {
+    background-color: transparent;
+    border: 1px solid #afabab;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow:
+        0 1px 1px hsla(0, 100%, 100%, 0.075),
+        0 2px 2px hsl(0deg 0% 0% / 0.075),
+        0 4px 4px hsl(0deg 0% 0% / 0.075),
+        0 4px 8px hsla(120, 95%, 29%, 0.904),
+        0 16px 16px hsl(0deg 0% 0% / 0.075);
+    /* width: 95%;
+    max-width: 280px; */
+    padding: 24px;
+    gap: 8px;
+    background: linear-gradient(180deg, #1a1a1a, #0f0f0f);
+}
+
+.tempo {
+    font-size: 32px;
+    color: #00FF7F;
+    font-weight: 600;
+    display: flex;
+    gap: 4px;
+    border-radius: 100px;
+    border: 2px solid #08bd46;
+}
+
+.segundos {
+    color: #fff;
+}
+
+.milissegundos {
+    color: #0a65ff;
+}
+
+span {
+    padding: 4px;
+    border-radius: 6px;
+    width: 60px;
+    text-align: center;
+}
+
+img {
+    width: 112px;
+    margin-bottom: 12px;
+}
+
+div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.start {
+    background-color: #08bd46;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    width: 85px;
+    border-radius: 4px;
+    height: 30px;
+    border: none;
+}
+
+.stop {
+    background-color: #FF0000;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    width: 85px;
+    border-radius: 4px;
+    height: 30px;
+    border: none;
+}
+
+.reset {
+    background-color: #0a65ff;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100px;
+    border-radius: 4px;
+    height: 30px;
+    border: none;
+}
+
+.start:active,
+.stop:active,
+.reset:active {
+    opacity: 0.8;
+}
+
+.start:active,
+.stop:active,
+.reset:active:focus {
+    background-color: #5e5e5e;
+}
+
+@media screen and (min-width: 320px) and (max-width: 940px) {
+    main {
+        width: 95%;
+    }
+
+    .tempo {
+        height: 100%;
+        font-size: 2rem;
+    }
+
+    .start,
+    .stop,
+    .reset {
+        font-size: 18px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+}
